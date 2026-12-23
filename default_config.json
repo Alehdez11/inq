@@ -1,0 +1,16 @@
+{
+  "shape_code_repo": ".",
+  "remote_directory": ".",
+  "source_project": "onetruust2prd-ns1-4857-320",
+  "billing_project": null,
+  "destination_project": null,
+  "schema": "bu_frd",
+  "db_tools_path": "REPLACE_WITH_CORPORATE_PATH/db_tools.R",
+  "bq_data_utils_path": "REPLACE_WITH_CORPORATE_PATH/bq_data_utils.R",
+  "start_date": "2023-01-01",
+  "end_date": "2023-11-30",
+  "force_restart": false,
+  "output_table_name": "bu_frd.inq_subscriber_rep_subscriber_mapping_index",
+  "delta_inq_subscribers_only": true,
+  "trade_lobs": ["AUTO", "RETAIL", "CARD", "SECURED", "UNSECURED"]
+}
